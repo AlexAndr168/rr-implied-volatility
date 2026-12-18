@@ -76,12 +76,5 @@ $$
 
 matches the forward growth at each half-step. Pairing gives up, middle and down probabilities $p^2$, $2p(1-p)$ and $(1-p)^2$. The code rejects grids with invalid probabilities. It sums discounted terminal payoffs using weights generated from the binomial mode, avoiding an extremely small starting weight in a tail.
 
-## Scope and sources
 
-This is a controlled test of numerical error for European calls. It cannot explain an observed market volatility smile or establish a general order of convergence for other payoffs. A useful next test would be to repeat the comparison for a discontinuous payoff, where the treatment of a node exactly at the strike matters.
 
-- Mark S. Joshi, [The Convergence of Binomial Trees for Pricing the American Put](https://fbe.unimelb.edu.au/__data/assets/pdf_file/0010/2591884/170.pdf#page=6), equations 2.13–2.14, for the strike-adjusted tree construction.
-- Mark S. Joshi, [Achieving Higher Order Convergence for the Prices of European Options in Binomial Trees](https://fbe.unimelb.edu.au/__data/assets/pdf_file/0007/2591980/160.pdf), for smooth convergence and extrapolation.
-- F. Diener and M. Diener, [Asymptotics of the Price Oscillations of a European Call Option in a Tree Model](https://doi.org/10.1111/j.0960-1627.2004.00192.x), for the effect of strike location on price errors.
-
-This study extends an earlier trinomial-tree convergence exercise. The Python implementation, tests and documentation were developed with assistance from OpenAI Codex.
