@@ -1,0 +1,2 @@
+# Only needed to regenerate the figure with --plot.
+matplotlib>=3.7,<4
